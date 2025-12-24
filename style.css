@@ -1,0 +1,14 @@
+body{
+    text-align: center;
+    background-color: beige;
+}
+
+img{
+    border: 20px solid burlywood;
+}
+
+h1{
+    color: chocolate;
+    font-family:Georgia, 'Times New Roman', Times, serif ;
+    font-size: 35px;
+}
